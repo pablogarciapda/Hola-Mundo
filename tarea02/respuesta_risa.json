@@ -1,1 +1,177 @@
-
+{
+  "error": {
+    "code": 3,
+    "message": "Bad image data."
+  },
+  "labelAnnotations": [
+    {
+      "description": "Chin",
+      "mid": "/m/0f9swq",
+      "score": 0.9885573,
+      "topicality": 0.0062522534
+    },
+    {
+      "description": "Smile",
+      "mid": "/m/019nj4",
+      "score": 0.9879383,
+      "topicality": 0.12990119
+    },
+    {
+      "description": "Cheek",
+      "mid": "/m/037p5b",
+      "score": 0.98694307,
+      "topicality": 0.006280191
+    },
+    {
+      "description": "Happiness",
+      "mid": "/m/016pp7",
+      "score": 0.98617005,
+      "topicality": 0.041125588
+    },
+    {
+      "description": "Eyebrow",
+      "mid": "/m/027n3_",
+      "score": 0.9855238,
+      "topicality": 0.002836621
+    },
+    {
+      "description": "Lips",
+      "mid": "/m/06pj2k",
+      "score": 0.9847963,
+      "topicality": 0.008937791
+    },
+    {
+      "description": "Beauty",
+      "mid": "/m/01f43",
+      "score": 0.9660325,
+      "topicality": 0.01541607
+    },
+    {
+      "description": "Mouth",
+      "mid": "/m/0283dt1",
+      "score": 0.96423084,
+      "topicality": 0.012573184
+    },
+    {
+      "description": "Neck",
+      "mid": "/m/0dzd8",
+      "score": 0.9565325,
+      "topicality": 0.0019067988
+    },
+    {
+      "description": "Headgear",
+      "mid": "/m/01443y",
+      "score": 0.955889,
+      "topicality": 0.029360788
+    },
+    {
+      "description": "Black hair",
+      "mid": "/m/0fc1fy",
+      "score": 0.9557685,
+      "topicality": 0.003318036
+    },
+    {
+      "description": "Facial expression",
+      "mid": "/m/01k74n",
+      "score": 0.94494975,
+      "topicality": 0.027427543
+    },
+    {
+      "description": "Tooth",
+      "mid": "/m/0cnxs6x",
+      "score": 0.9328319,
+      "topicality": 0.0005421637
+    },
+    {
+      "description": "Knit cap",
+      "mid": "/m/021_yc",
+      "score": 0.9166241,
+      "topicality": 0.019610316
+    },
+    {
+      "description": "Eyelash",
+      "mid": "/m/03f52z",
+      "score": 0.90221065,
+      "topicality": 0.0009436884
+    },
+    {
+      "description": "Portrait photography",
+      "mid": "/m/0chml9",
+      "score": 0.8372589,
+      "topicality": 0.00703871
+    },
+    {
+      "description": "Beanie",
+      "mid": "/m/02gw_5",
+      "score": 0.82272696,
+      "topicality": 0.05278128
+    },
+    {
+      "description": "Pleased",
+      "mid": "/j/4kr7kk",
+      "score": 0.80491096,
+      "topicality": 0.010614168
+    },
+    {
+      "description": "Lipstick",
+      "mid": "/m/06c7f7",
+      "score": 0.7891809,
+      "topicality": 0.002159462
+    },
+    {
+      "description": "Woolen",
+      "mid": "/m/01yh65",
+      "score": 0.7872998,
+      "topicality": 0.0012967681
+    },
+    {
+      "description": "Laughter",
+      "mid": "/m/01j3sz",
+      "score": 0.7575793,
+      "topicality": 0.030184053
+    },
+    {
+      "description": "Wool",
+      "mid": "/m/09kxp",
+      "score": 0.7104977,
+      "topicality": 0.005477835
+    },
+    {
+      "description": "Portrait",
+      "mid": "/m/01dv4h",
+      "score": 0.6316589,
+      "topicality": 0.045725536
+    },
+    {
+      "description": "Throat",
+      "mid": "/m/0mhy4",
+      "score": 0.6183814,
+      "topicality": 0.0007158399
+    },
+    {
+      "description": "Makeover",
+      "mid": "/m/02qp_b",
+      "score": 0.5609668,
+      "topicality": 0.0015137391
+    },
+    {
+      "description": "Beret",
+      "mid": "/m/02h201",
+      "score": 0.5078257,
+      "topicality": 0.053300485
+    },
+    {
+      "description": "Cosmetic dentistry",
+      "mid": "/m/03rz8v",
+      "score": 0.50302905,
+      "topicality": 0.001061169
+    }
+  ],
+  "safeSearchAnnotation": {
+    "adult": "VERY_UNLIKELY",
+    "medical": "VERY_UNLIKELY",
+    "racy": "UNLIKELY",
+    "spoof": "VERY_UNLIKELY",
+    "violence": "VERY_UNLIKELY"
+  }
+}
