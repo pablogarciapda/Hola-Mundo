@@ -1,1 +1,799 @@
-
+{
+  "cropHintsAnnotation": {
+    "cropHints": [
+      {
+        "boundingPoly": {
+          "vertices": [
+            {
+              "x": 39
+            },
+            {
+              "x": 764
+            },
+            {
+              "x": 764,
+              "y": 905
+            },
+            {
+              "x": 39,
+              "y": 905
+            }
+          ]
+        },
+        "confidence": 0.2709476,
+        "importanceFraction": 1
+      },
+      {
+        "boundingPoly": {
+          "vertices": [
+            {
+              "y": 54
+            },
+            {
+              "x": 797,
+              "y": 54
+            },
+            {
+              "x": 797,
+              "y": 852
+            },
+            {
+              "y": 852
+            }
+          ]
+        },
+        "confidence": 0.27939966,
+        "importanceFraction": 1
+      },
+      {
+        "boundingPoly": {
+          "vertices": [
+            {
+              "y": 120
+            },
+            {
+              "x": 797,
+              "y": 120
+            },
+            {
+              "x": 797,
+              "y": 785
+            },
+            {
+              "y": 785
+            }
+          ]
+        },
+        "confidence": 0.3352796,
+        "importanceFraction": 1
+      }
+    ]
+  },
+  "faceAnnotations": [
+    {
+      "blurredLikelihood": "VERY_UNLIKELY",
+      "boundingPoly": {
+        "vertices": [
+          {
+            "x": 97,
+            "y": 33
+          },
+          {
+            "x": 724,
+            "y": 33
+          },
+          {
+            "x": 724,
+            "y": 761
+          },
+          {
+            "x": 97,
+            "y": 761
+          }
+        ]
+      },
+      "detectionConfidence": 0.96484375,
+      "fdBoundingPoly": {
+        "vertices": [
+          {
+            "x": 166,
+            "y": 190
+          },
+          {
+            "x": 670,
+            "y": 190
+          },
+          {
+            "x": 670,
+            "y": 698
+          },
+          {
+            "x": 166,
+            "y": 698
+          }
+        ]
+      },
+      "headwearLikelihood": "VERY_UNLIKELY",
+      "landmarkingConfidence": 0.58161944,
+      "landmarks": [
+        {
+          "position": {
+            "x": 297.93634,
+            "y": 380.49988,
+            "z": 0.0024027824
+          },
+          "type": "LEFT_EYE"
+        },
+        {
+          "position": {
+            "x": 474.4081,
+            "y": 363.68073,
+            "z": -33.08268
+          },
+          "type": "RIGHT_EYE"
+        },
+        {
+          "position": {
+            "x": 240.40433,
+            "y": 328.74814,
+            "z": 32.624874
+          },
+          "type": "LEFT_OF_LEFT_EYEBROW"
+        },
+        {
+          "position": {
+            "x": 326.69382,
+            "y": 330.449,
+            "z": -40.625786
+          },
+          "type": "RIGHT_OF_LEFT_EYEBROW"
+        },
+        {
+          "position": {
+            "x": 413.06244,
+            "y": 325.35312,
+            "z": -56.92404
+          },
+          "type": "LEFT_OF_RIGHT_EYEBROW"
+        },
+        {
+          "position": {
+            "x": 532.0711,
+            "y": 311.20563,
+            "z": -24.699856
+          },
+          "type": "RIGHT_OF_RIGHT_EYEBROW"
+        },
+        {
+          "position": {
+            "x": 371.87106,
+            "y": 365.71606,
+            "z": -53.89537
+          },
+          "type": "MIDPOINT_BETWEEN_EYES"
+        },
+        {
+          "position": {
+            "x": 369.77063,
+            "y": 461.4593,
+            "z": -112.74724
+          },
+          "type": "NOSE_TIP"
+        },
+        {
+          "position": {
+            "x": 388.4556,
+            "y": 551.06506,
+            "z": -78.14174
+          },
+          "type": "UPPER_LIP"
+        },
+        {
+          "position": {
+            "x": 400.77924,
+            "y": 603.4177,
+            "z": -68.52894
+          },
+          "type": "LOWER_LIP"
+        },
+        {
+          "position": {
+            "x": 307.7968,
+            "y": 590.95685,
+            "z": -15.025556
+          },
+          "type": "MOUTH_LEFT"
+        },
+        {
+          "position": {
+            "x": 478.98495,
+            "y": 587.923,
+            "z": -45.973183
+          },
+          "type": "MOUTH_RIGHT"
+        },
+        {
+          "position": {
+            "x": 395.38724,
+            "y": 581.5633,
+            "z": -66.36305
+          },
+          "type": "MOUTH_CENTER"
+        },
+        {
+          "position": {
+            "x": 435.45676,
+            "y": 487.50452,
+            "z": -56.557293
+          },
+          "type": "NOSE_BOTTOM_RIGHT"
+        },
+        {
+          "position": {
+            "x": 337.08408,
+            "y": 498.55798,
+            "z": -38.439953
+          },
+          "type": "NOSE_BOTTOM_LEFT"
+        },
+        {
+          "position": {
+            "x": 383.83658,
+            "y": 501.5697,
+            "z": -75.23163
+          },
+          "type": "NOSE_BOTTOM_CENTER"
+        },
+        {
+          "position": {
+            "x": 290.49338,
+            "y": 363.95758,
+            "z": -9.269859
+          },
+          "type": "LEFT_EYE_TOP_BOUNDARY"
+        },
+        {
+          "position": {
+            "x": 332.59744,
+            "y": 384.7727,
+            "z": -7.3191757
+          },
+          "type": "LEFT_EYE_RIGHT_CORNER"
+        },
+        {
+          "position": {
+            "x": 294.1427,
+            "y": 396.12268,
+            "z": -2.3071055
+          },
+          "type": "LEFT_EYE_BOTTOM_BOUNDARY"
+        },
+        {
+          "position": {
+            "x": 269.04462,
+            "y": 378.56232,
+            "z": 24.118917
+          },
+          "type": "LEFT_EYE_LEFT_CORNER"
+        },
+        {
+          "position": {
+            "x": 476.3729,
+            "y": 344.32678,
+            "z": -43.122543
+          },
+          "type": "RIGHT_EYE_TOP_BOUNDARY"
+        },
+        {
+          "position": {
+            "x": 510.82367,
+            "y": 364.6169,
+            "z": -23.23727
+          },
+          "type": "RIGHT_EYE_RIGHT_CORNER"
+        },
+        {
+          "position": {
+            "x": 477.83664,
+            "y": 378.59833,
+            "z": -36.53668
+          },
+          "type": "RIGHT_EYE_BOTTOM_BOUNDARY"
+        },
+        {
+          "position": {
+            "x": 437.91327,
+            "y": 370.4806,
+            "z": -26.58588
+          },
+          "type": "RIGHT_EYE_LEFT_CORNER"
+        },
+        {
+          "position": {
+            "x": 277.3107,
+            "y": 313.14575,
+            "z": -15.110342
+          },
+          "type": "LEFT_EYEBROW_UPPER_MIDPOINT"
+        },
+        {
+          "position": {
+            "x": 468.09915,
+            "y": 300.6279,
+            "z": -51.41536
+          },
+          "type": "RIGHT_EYEBROW_UPPER_MIDPOINT"
+        },
+        {
+          "position": {
+            "x": 212.4215,
+            "y": 447.596,
+            "z": 248.79396
+          },
+          "type": "LEFT_EAR_TRAGION"
+        },
+        {
+          "position": {
+            "x": 622.41895,
+            "y": 447.85168,
+            "z": 170.12672
+          },
+          "type": "RIGHT_EAR_TRAGION"
+        },
+        {
+          "position": {
+            "x": 365.65994,
+            "y": 324.8205,
+            "z": -54.879436
+          },
+          "type": "FOREHEAD_GLABELLA"
+        },
+        {
+          "position": {
+            "x": 417.70395,
+            "y": 699.8492,
+            "z": -48.401886
+          },
+          "type": "CHIN_GNATHION"
+        },
+        {
+          "position": {
+            "x": 256.51852,
+            "y": 628.24567,
+            "z": 152.0047
+          },
+          "type": "CHIN_LEFT_GONION"
+        },
+        {
+          "position": {
+            "x": 579.9559,
+            "y": 597.8679,
+            "z": 90.80885
+          },
+          "type": "CHIN_RIGHT_GONION"
+        },
+        {
+          "position": {
+            "x": 277.44247,
+            "y": 508.31934,
+            "z": 16.436708
+          },
+          "type": "LEFT_CHEEK_CENTER"
+        },
+        {
+          "position": {
+            "x": 522.22205,
+            "y": 496.2531,
+            "z": -30.732521
+          },
+          "type": "RIGHT_CHEEK_CENTER"
+        }
+      ],
+      "panAngle": -10.091433,
+      "rollAngle": -4.5606966,
+      "tiltAngle": 2.6974814,
+      "underExposedLikelihood": "VERY_UNLIKELY"
+    }
+  ],
+  "imagePropertiesAnnotation": {
+    "cropHints": [
+      {
+        "boundingPoly": {
+          "vertices": [
+            {
+              "x": 39
+            },
+            {
+              "x": 764
+            },
+            {
+              "x": 764,
+              "y": 905
+            },
+            {
+              "x": 39,
+              "y": 905
+            }
+          ]
+        },
+        "confidence": 0.2709476,
+        "importanceFraction": 1
+      },
+      {
+        "boundingPoly": {
+          "vertices": [
+            {
+              "y": 54
+            },
+            {
+              "x": 797,
+              "y": 54
+            },
+            {
+              "x": 797,
+              "y": 852
+            },
+            {
+              "y": 852
+            }
+          ]
+        },
+        "confidence": 0.27939966,
+        "importanceFraction": 1
+      },
+      {
+        "boundingPoly": {
+          "vertices": [
+            {
+              "y": 120
+            },
+            {
+              "x": 797,
+              "y": 120
+            },
+            {
+              "x": 797,
+              "y": 785
+            },
+            {
+              "y": 785
+            }
+          ]
+        },
+        "confidence": 0.3352796,
+        "importanceFraction": 1
+      }
+    ],
+    "dominantColors": {
+      "colors": [
+        {
+          "color": {
+            "blue": 43,
+            "green": 47,
+            "red": 53
+          },
+          "hex": "352F2B",
+          "percent": 33.13088358263067,
+          "percentRounded": 33,
+          "pixelFraction": 0.34562042,
+          "rgb": "53, 47,\n 43",
+          "score": 0.2968455
+        },
+        {
+          "color": {
+            "blue": 178,
+            "green": 185,
+            "red": 205
+          },
+          "hex": "CDB9B2",
+          "percent": 7.479878721203331,
+          "percentRounded": 7,
+          "pixelFraction": 0.05827137,
+          "rgb": "205, 185,\n 178",
+          "score": 0.067018084
+        },
+        {
+          "color": {
+            "blue": 20,
+            "green": 24,
+            "red": 31
+          },
+          "hex": "1F1814",
+          "percent": 21.479390497280363,
+          "percentRounded": 21,
+          "pixelFraction": 0.21905817,
+          "rgb": "31, 24,\n 20",
+          "score": 0.19245066
+        },
+        {
+          "color": {
+            "blue": 72,
+            "green": 80,
+            "red": 90
+          },
+          "hex": "5A5048",
+          "percent": 9.795202978690275,
+          "percentRounded": 10,
+          "pixelFraction": 0.085113116,
+          "rgb": "90, 80,\n 72",
+          "score": 0.087762885
+        },
+        {
+          "color": {
+            "blue": 40,
+            "green": 52,
+            "red": 69
+          },
+          "hex": "453428",
+          "percent": 6.567468146382403,
+          "percentRounded": 7,
+          "pixelFraction": 0.040341716,
+          "rgb": "69, 52,\n 40",
+          "score": 0.058843084
+        },
+        {
+          "color": {
+            "blue": 66,
+            "green": 78,
+            "red": 97
+          },
+          "hex": "614E42",
+          "percent": 6.53120565764826,
+          "percentRounded": 7,
+          "pixelFraction": 0.0449296,
+          "rgb": "97, 78,\n 66",
+          "score": 0.05851818
+        },
+        {
+          "color": {
+            "blue": 67,
+            "green": 78,
+            "red": 107
+          },
+          "hex": "6B4E43",
+          "percent": 5.757701696446489,
+          "percentRounded": 6,
+          "pixelFraction": 0.046353426,
+          "rgb": "107, 78,\n 67",
+          "score": 0.051587753
+        },
+        {
+          "color": {
+            "blue": 97,
+            "green": 109,
+            "red": 138
+          },
+          "hex": "8A6D61",
+          "percent": 3.3922806853238487,
+          "percentRounded": 3,
+          "pixelFraction": 0.036597583,
+          "rgb": "138, 109,\n 97",
+          "score": 0.030394096
+        },
+        {
+          "color": {
+            "blue": 151,
+            "green": 158,
+            "red": 178
+          },
+          "hex": "B29E97",
+          "percent": 2.9768134418830408,
+          "percentRounded": 3,
+          "pixelFraction": 0.02183199,
+          "rgb": "178, 158,\n 151",
+          "score": 0.0266716
+        },
+        {
+          "color": {
+            "blue": 139,
+            "green": 152,
+            "red": 174
+          },
+          "hex": "AE988B",
+          "percent": 2.8891745925113272,
+          "percentRounded": 3,
+          "pixelFraction": 0.019037072,
+          "rgb": "174, 152,\n 139",
+          "score": 0.025886375
+        }
+      ]
+    }
+  },
+  "labelAnnotations": [
+    {
+      "description": "Chin",
+      "mid": "/m/0f9swq",
+      "score": 0.98853457,
+      "topicality": 0.015348702
+    },
+    {
+      "description": "Cheek",
+      "mid": "/m/037p5b",
+      "score": 0.98690116,
+      "topicality": 0.02571981
+    },
+    {
+      "description": "Eyebrow",
+      "mid": "/m/027n3_",
+      "score": 0.98598677,
+      "topicality": 0.01832013
+    },
+    {
+      "description": "Lips",
+      "mid": "/m/06pj2k",
+      "score": 0.98479545,
+      "topicality": 0.014085344
+    },
+    {
+      "description": "Forehead",
+      "mid": "/m/025kyy",
+      "score": 0.98381025,
+      "topicality": 0.045247164
+    },
+    {
+      "description": "Skin",
+      "mid": "/m/06z04",
+      "score": 0.9814628,
+      "topicality": 0.087519124
+    },
+    {
+      "description": "Eyelash",
+      "mid": "/m/03f52z",
+      "score": 0.97182786,
+      "topicality": 0.0015348983
+    },
+    {
+      "description": "Jaw",
+      "mid": "/m/01k9lj",
+      "score": 0.9631445,
+      "topicality": 0.01010395
+    },
+    {
+      "description": "Beauty",
+      "mid": "/m/01f43",
+      "score": 0.95965296,
+      "topicality": 0.08453313
+    },
+    {
+      "description": "Neck",
+      "mid": "/m/0dzd8",
+      "score": 0.95628184,
+      "topicality": 0.009113146
+    },
+    {
+      "description": "Facial expression",
+      "mid": "/m/01k74n",
+      "score": 0.9449049,
+      "topicality": 0.07926684
+    },
+    {
+      "description": "Close-up",
+      "mid": "/m/02cqfm",
+      "score": 0.89229745,
+      "topicality": 0.029228138
+    },
+    {
+      "description": "Brown hair",
+      "mid": "/m/02ksmb",
+      "score": 0.8879796,
+      "topicality": 0.007822462
+    },
+    {
+      "description": "Portrait photography",
+      "mid": "/m/0chml9",
+      "score": 0.886225,
+      "topicality": 0.1440577
+    },
+    {
+      "description": "Blond",
+      "mid": "/m/0294jb",
+      "score": 0.8370372,
+      "topicality": 0.009734554
+    },
+    {
+      "description": "Step cutting",
+      "mid": "/m/026mhtg",
+      "score": 0.8234864,
+      "topicality": 0.00038241278
+    },
+    {
+      "description": "Long hair",
+      "mid": "/m/02pd__z",
+      "score": 0.77275366,
+      "topicality": 0.011998374
+    },
+    {
+      "description": "Layered hair",
+      "mid": "/m/09spj9",
+      "score": 0.73017424,
+      "topicality": 0.00069837953
+    },
+    {
+      "description": "Portrait",
+      "mid": "/m/01dv4h",
+      "score": 0.7276299,
+      "topicality": 0.45132133
+    },
+    {
+      "description": "Curtained hair",
+      "mid": "/m/09_2bb",
+      "score": 0.70715773,
+      "topicality": 0.00017861223
+    },
+    {
+      "description": "Self-portrait",
+      "mid": "/m/0266180",
+      "score": 0.698342
+    },
+    {
+      "description": "No expression",
+      "mid": "/j/9_bhpn",
+      "score": 0.65020704,
+      "topicality": 0.010165241
+    },
+    {
+      "description": "Feathered hair",
+      "mid": "/m/027qw1p",
+      "score": 0.63218075,
+      "topicality": 0.00024611477
+    },
+    {
+      "description": "Surfer hair",
+      "mid": "/m/02z1w6j",
+      "score": 0.61861736,
+      "topicality": 0.00021146152
+    },
+    {
+      "description": "Throat",
+      "mid": "/m/0mhy4",
+      "score": 0.5913261,
+      "topicality": 0.006636186
+    },
+    {
+      "description": "Hair coloring",
+      "mid": "/m/028mzr",
+      "score": 0.5256327,
+      "topicality": 0.0019944669
+    },
+    {
+      "description": "Model",
+      "mid": "/m/0d1pc",
+      "score": 0.51766676,
+      "topicality": 0.052890006
+    }
+  ],
+  "localizedObjectAnnotations": [
+    {
+      "boundingPoly": {
+        "normalizedVertices": [
+          {
+            "x": 0.029052734,
+            "y": 0.048339844
+          },
+          {
+            "x": 0.984375,
+            "y": 0.048339844
+          },
+          {
+            "x": 0.984375,
+            "y": 0.99609375
+          },
+          {
+            "x": 0.029052734,
+            "y": 0.99609375
+          }
+        ]
+      },
+      "mid": "/m/01g317",
+      "name": "Person",
+      "score": 0.78361565
+    }
+  ],
+  "safeSearchAnnotation": {
+    "adult": "VERY_UNLIKELY",
+    "medical": "VERY_UNLIKELY",
+    "racy": "POSSIBLE",
+    "spoof": "VERY_UNLIKELY",
+    "violence": "VERY_UNLIKELY"
+  }
+}
