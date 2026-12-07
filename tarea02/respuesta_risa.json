@@ -1,176 +1,848 @@
 {
-  "error": {
-    "code": 3,
-    "message": "Bad image data."
+  "cropHintsAnnotation": {
+    "cropHints": [
+      {
+        "boundingPoly": {
+          "vertices": [
+            {
+              "y": 21
+            },
+            {
+              "x": 719,
+              "y": 21
+            },
+            {
+              "x": 719,
+              "y": 921
+            },
+            {
+              "y": 921
+            }
+          ]
+        },
+        "confidence": 0.36796874,
+        "importanceFraction": 1
+      },
+      {
+        "boundingPoly": {
+          "vertices": [
+            {
+              "y": 110
+            },
+            {
+              "x": 719,
+              "y": 110
+            },
+            {
+              "x": 719,
+              "y": 831
+            },
+            {
+              "y": 831
+            }
+          ]
+        },
+        "confidence": 0.45996094,
+        "importanceFraction": 1
+      },
+      {
+        "boundingPoly": {
+          "vertices": [
+            {
+              "y": 188
+            },
+            {
+              "x": 719,
+              "y": 188
+            },
+            {
+              "x": 719,
+              "y": 788
+            },
+            {
+              "y": 788
+            }
+          ]
+        },
+        "confidence": 0.5459414,
+        "importanceFraction": 0.98910826
+      }
+    ]
+  },
+  "faceAnnotations": [
+    {
+      "blurredLikelihood": "VERY_UNLIKELY",
+      "boundingPoly": {
+        "vertices": [
+          {
+            "x": 24,
+            "y": 65
+          },
+          {
+            "x": 681,
+            "y": 65
+          },
+          {
+            "x": 681,
+            "y": 829
+          },
+          {
+            "x": 24,
+            "y": 829
+          }
+        ]
+      },
+      "detectionConfidence": 0.9140625,
+      "fdBoundingPoly": {
+        "vertices": [
+          {
+            "x": 89,
+            "y": 251
+          },
+          {
+            "x": 612,
+            "y": 251
+          },
+          {
+            "x": 612,
+            "y": 759
+          },
+          {
+            "x": 89,
+            "y": 759
+          }
+        ]
+      },
+      "headwearLikelihood": "LIKELY",
+      "landmarkingConfidence": 0.5493494,
+      "landmarks": [
+        {
+          "position": {
+            "x": 240.67905,
+            "y": 420.69156,
+            "z": 0.0040283203
+          },
+          "type": "LEFT_EYE"
+        },
+        {
+          "position": {
+            "x": 452.173,
+            "y": 417.68616,
+            "z": -9.692612
+          },
+          "type": "RIGHT_EYE"
+        },
+        {
+          "position": {
+            "x": 177.73245,
+            "y": 373.06866,
+            "z": 28.540216
+          },
+          "type": "LEFT_OF_LEFT_EYEBROW"
+        },
+        {
+          "position": {
+            "x": 297.5641,
+            "y": 370.6912,
+            "z": -32.448692
+          },
+          "type": "RIGHT_OF_LEFT_EYEBROW"
+        },
+        {
+          "position": {
+            "x": 389.94443,
+            "y": 360.0299,
+            "z": -35.314903
+          },
+          "type": "LEFT_OF_RIGHT_EYEBROW"
+        },
+        {
+          "position": {
+            "x": 517.67883,
+            "y": 375.03018,
+            "z": 11.56175
+          },
+          "type": "RIGHT_OF_RIGHT_EYEBROW"
+        },
+        {
+          "position": {
+            "x": 343.15826,
+            "y": 406.07587,
+            "z": -43.242546
+          },
+          "type": "MIDPOINT_BETWEEN_EYES"
+        },
+        {
+          "position": {
+            "x": 343.18842,
+            "y": 497.8396,
+            "z": -114.5222
+          },
+          "type": "NOSE_TIP"
+        },
+        {
+          "position": {
+            "x": 342.29755,
+            "y": 570.1631,
+            "z": -81.812836
+          },
+          "type": "UPPER_LIP"
+        },
+        {
+          "position": {
+            "x": 337.4986,
+            "y": 699.93066,
+            "z": -86.79426
+          },
+          "type": "LOWER_LIP"
+        },
+        {
+          "position": {
+            "x": 248.12833,
+            "y": 619.72815,
+            "z": -30.465279
+          },
+          "type": "MOUTH_LEFT"
+        },
+        {
+          "position": {
+            "x": 441.11636,
+            "y": 614.6194,
+            "z": -38.347397
+          },
+          "type": "MOUTH_RIGHT"
+        },
+        {
+          "position": {
+            "x": 344.71396,
+            "y": 619.6708,
+            "z": -74.655685
+          },
+          "type": "MOUTH_CENTER"
+        },
+        {
+          "position": {
+            "x": 402.7613,
+            "y": 519.7883,
+            "z": -47.94395
+          },
+          "type": "NOSE_BOTTOM_RIGHT"
+        },
+        {
+          "position": {
+            "x": 287.96115,
+            "y": 516.93036,
+            "z": -41.64415
+          },
+          "type": "NOSE_BOTTOM_LEFT"
+        },
+        {
+          "position": {
+            "x": 342.86798,
+            "y": 530.6478,
+            "z": -76.15825
+          },
+          "type": "NOSE_BOTTOM_CENTER"
+        },
+        {
+          "position": {
+            "x": 240.03487,
+            "y": 400.22778,
+            "z": -7.7648983
+          },
+          "type": "LEFT_EYE_TOP_BOUNDARY"
+        },
+        {
+          "position": {
+            "x": 284.10486,
+            "y": 423.6175,
+            "z": -2.5213661
+          },
+          "type": "LEFT_EYE_RIGHT_CORNER"
+        },
+        {
+          "position": {
+            "x": 239.48596,
+            "y": 435.67438,
+            "z": -4.373848
+          },
+          "type": "LEFT_EYE_BOTTOM_BOUNDARY"
+        },
+        {
+          "position": {
+            "x": 198.60132,
+            "y": 421.32413,
+            "z": 19.833504
+          },
+          "type": "LEFT_EYE_LEFT_CORNER"
+        },
+        {
+          "position": {
+            "x": 451.2364,
+            "y": 398.06674,
+            "z": -17.531534
+          },
+          "type": "RIGHT_EYE_TOP_BOUNDARY"
+        },
+        {
+          "position": {
+            "x": 496.4478,
+            "y": 420.50586,
+            "z": 5.6968174
+          },
+          "type": "RIGHT_EYE_RIGHT_CORNER"
+        },
+        {
+          "position": {
+            "x": 450.8456,
+            "y": 433.63422,
+            "z": -14.23196
+          },
+          "type": "RIGHT_EYE_BOTTOM_BOUNDARY"
+        },
+        {
+          "position": {
+            "x": 405.14862,
+            "y": 419.20657,
+            "z": -7.871876
+          },
+          "type": "RIGHT_EYE_LEFT_CORNER"
+        },
+        {
+          "position": {
+            "x": 236.52165,
+            "y": 352.52875,
+            "z": -11.022835
+          },
+          "type": "LEFT_EYEBROW_UPPER_MIDPOINT"
+        },
+        {
+          "position": {
+            "x": 452.9376,
+            "y": 346.97278,
+            "z": -20.77691
+          },
+          "type": "RIGHT_EYEBROW_UPPER_MIDPOINT"
+        },
+        {
+          "position": {
+            "x": 136.07773,
+            "y": 498.99512,
+            "z": 239.89085
+          },
+          "type": "LEFT_EAR_TRAGION"
+        },
+        {
+          "position": {
+            "x": 575.9918,
+            "y": 506.07416,
+            "z": 216.48729
+          },
+          "type": "RIGHT_EAR_TRAGION"
+        },
+        {
+          "position": {
+            "x": 340.8357,
+            "y": 362.82797,
+            "z": -40.201218
+          },
+          "type": "FOREHEAD_GLABELLA"
+        },
+        {
+          "position": {
+            "x": 332.98105,
+            "y": 807.1854,
+            "z": -76.97394
+          },
+          "type": "CHIN_GNATHION"
+        },
+        {
+          "position": {
+            "x": 169.01141,
+            "y": 664.11395,
+            "z": 128.28569
+          },
+          "type": "CHIN_LEFT_GONION"
+        },
+        {
+          "position": {
+            "x": 530.0694,
+            "y": 669.2872,
+            "z": 109.885895
+          },
+          "type": "CHIN_RIGHT_GONION"
+        },
+        {
+          "position": {
+            "x": 199.47044,
+            "y": 546.4484,
+            "z": 1.6275578
+          },
+          "type": "LEFT_CHEEK_CENTER"
+        },
+        {
+          "position": {
+            "x": 495.6441,
+            "y": 544.2614,
+            "z": -12.046443
+          },
+          "type": "RIGHT_CHEEK_CENTER"
+        }
+      ],
+      "panAngle": -2.802144,
+      "rollAngle": 0.16394435,
+      "tiltAngle": 7.8889036,
+      "underExposedLikelihood": "VERY_UNLIKELY"
+    }
+  ],
+  "imagePropertiesAnnotation": {
+    "cropHints": [
+      {
+        "boundingPoly": {
+          "vertices": [
+            {
+              "y": 21
+            },
+            {
+              "x": 719,
+              "y": 21
+            },
+            {
+              "x": 719,
+              "y": 921
+            },
+            {
+              "y": 921
+            }
+          ]
+        },
+        "confidence": 0.36796874,
+        "importanceFraction": 1
+      },
+      {
+        "boundingPoly": {
+          "vertices": [
+            {
+              "y": 110
+            },
+            {
+              "x": 719,
+              "y": 110
+            },
+            {
+              "x": 719,
+              "y": 831
+            },
+            {
+              "y": 831
+            }
+          ]
+        },
+        "confidence": 0.45996094,
+        "importanceFraction": 1
+      },
+      {
+        "boundingPoly": {
+          "vertices": [
+            {
+              "y": 188
+            },
+            {
+              "x": 719,
+              "y": 188
+            },
+            {
+              "x": 719,
+              "y": 788
+            },
+            {
+              "y": 788
+            }
+          ]
+        },
+        "confidence": 0.5459414,
+        "importanceFraction": 0.98910826
+      }
+    ],
+    "dominantColors": {
+      "colors": [
+        {
+          "color": {
+            "blue": 45,
+            "green": 165,
+            "red": 233
+          },
+          "hex": "E9A52D",
+          "percent": 52.212152335612075,
+          "percentRounded": 52,
+          "pixelFraction": 0.16323847,
+          "rgb": "233, 165,\n 45",
+          "score": 0.44074526
+        },
+        {
+          "color": {
+            "blue": 18,
+            "green": 13,
+            "red": 19
+          },
+          "hex": "130D12",
+          "percent": 21.80363600625101,
+          "percentRounded": 22,
+          "pixelFraction": 0.28844774,
+          "rgb": "19, 13,\n 18",
+          "score": 0.18405388
+        },
+        {
+          "color": {
+            "blue": 26,
+            "green": 5,
+            "red": 156
+          },
+          "hex": "9C051A",
+          "percent": 2.865257462748324,
+          "percentRounded": 3,
+          "pixelFraction": 0.011480507,
+          "rgb": "156, 5,\n 26",
+          "score": 0.024186872
+        },
+        {
+          "color": {
+            "blue": 32,
+            "green": 38,
+            "red": 80
+          },
+          "hex": "502620",
+          "percent": 2.2435216156309066,
+          "percentRounded": 2,
+          "pixelFraction": 0.019732121,
+          "rgb": "80, 38,\n 32",
+          "score": 0.018938532
+        },
+        {
+          "color": {
+            "blue": 41,
+            "green": 13,
+            "red": 226
+          },
+          "hex": "E20D29",
+          "percent": 1.333562347911561,
+          "percentRounded": 1,
+          "pixelFraction": 0.033544607,
+          "rgb": "226, 13,\n 41",
+          "score": 0.011257174
+        },
+        {
+          "color": {
+            "blue": 24,
+            "green": 114,
+            "red": 165
+          },
+          "hex": "A57218",
+          "percent": 0.7034564740279512,
+          "percentRounded": 1,
+          "pixelFraction": 0.0028701269,
+          "rgb": "165, 114,\n 24",
+          "score": 0.005938179
+        },
+        {
+          "color": {
+            "blue": 172,
+            "green": 181,
+            "red": 230
+          },
+          "hex": "E6B5AC",
+          "percent": 0.5151085414504111,
+          "percentRounded": 1,
+          "pixelFraction": 0.03025592,
+          "rgb": "230, 181,\n 172",
+          "score": 0.004348253
+        },
+        {
+          "color": {
+            "blue": 231,
+            "green": 238,
+            "red": 249
+          },
+          "hex": "F9EEE7",
+          "percent": 0.22682875599482274,
+          "percentRounded": 0,
+          "pixelFraction": 0.0026309495,
+          "rgb": "249, 238,\n 231",
+          "score": 0.0019147592
+        },
+        {
+          "color": {
+            "blue": 34,
+            "green": 156,
+            "red": 223
+          },
+          "hex": "DF9C22",
+          "percent": 15.013130608466419,
+          "percentRounded": 15,
+          "pixelFraction": 0.045862235,
+          "rgb": "223, 156,\n 34",
+          "score": 0.1267323
+        },
+        {
+          "color": {
+            "blue": 23,
+            "green": 18,
+            "red": 44
+          },
+          "hex": "2C1217",
+          "percent": 3.08334585190652,
+          "percentRounded": 3,
+          "pixelFraction": 0.01817747,
+          "rgb": "44, 18,\n 23",
+          "score": 0.02602785
+        }
+      ]
+    }
   },
   "labelAnnotations": [
     {
       "description": "Chin",
       "mid": "/m/0f9swq",
-      "score": 0.9885573,
-      "topicality": 0.0062522534
-    },
-    {
-      "description": "Smile",
-      "mid": "/m/019nj4",
-      "score": 0.9879383,
-      "topicality": 0.12990119
+      "score": 0.9886007,
+      "topicality": 0.0071173077
     },
     {
       "description": "Cheek",
       "mid": "/m/037p5b",
-      "score": 0.98694307,
-      "topicality": 0.006280191
-    },
-    {
-      "description": "Happiness",
-      "mid": "/m/016pp7",
-      "score": 0.98617005,
-      "topicality": 0.041125588
+      "score": 0.9869368,
+      "topicality": 0.008966301
     },
     {
       "description": "Eyebrow",
       "mid": "/m/027n3_",
-      "score": 0.9855238,
-      "topicality": 0.002836621
+      "score": 0.98583084,
+      "topicality": 0.006658027
     },
     {
       "description": "Lips",
       "mid": "/m/06pj2k",
       "score": 0.9847963,
-      "topicality": 0.008937791
+      "topicality": 0.02008053
+    },
+    {
+      "description": "Forehead",
+      "mid": "/m/025kyy",
+      "score": 0.9812571,
+      "topicality": 0.00910019
+    },
+    {
+      "description": "Skin",
+      "mid": "/m/06z04",
+      "score": 0.98052174,
+      "topicality": 0.0053929393
     },
     {
       "description": "Beauty",
       "mid": "/m/01f43",
-      "score": 0.9660325,
-      "topicality": 0.01541607
-    },
-    {
-      "description": "Mouth",
-      "mid": "/m/0283dt1",
-      "score": 0.96423084,
-      "topicality": 0.012573184
-    },
-    {
-      "description": "Neck",
-      "mid": "/m/0dzd8",
-      "score": 0.9565325,
-      "topicality": 0.0019067988
-    },
-    {
-      "description": "Headgear",
-      "mid": "/m/01443y",
-      "score": 0.955889,
-      "topicality": 0.029360788
-    },
-    {
-      "description": "Black hair",
-      "mid": "/m/0fc1fy",
-      "score": 0.9557685,
-      "topicality": 0.003318036
-    },
-    {
-      "description": "Facial expression",
-      "mid": "/m/01k74n",
-      "score": 0.94494975,
-      "topicality": 0.027427543
-    },
-    {
-      "description": "Tooth",
-      "mid": "/m/0cnxs6x",
-      "score": 0.9328319,
-      "topicality": 0.0005421637
+      "score": 0.9704218,
+      "topicality": 0.030951573
     },
     {
       "description": "Knit cap",
       "mid": "/m/021_yc",
-      "score": 0.9166241,
-      "topicality": 0.019610316
+      "score": 0.95677584,
+      "topicality": 0.050360505
+    },
+    {
+      "description": "Headgear",
+      "mid": "/m/01443y",
+      "score": 0.9567623,
+      "topicality": 0.037488174
+    },
+    {
+      "description": "Happiness",
+      "mid": "/m/016pp7",
+      "score": 0.9495541,
+      "topicality": 0.006167802
+    },
+    {
+      "description": "Black hair",
+      "mid": "/m/0fc1fy",
+      "score": 0.9479469,
+      "topicality": 0.0053386404
+    },
+    {
+      "description": "Smile",
+      "mid": "/m/019nj4",
+      "score": 0.94604367,
+      "topicality": 0.03231884
+    },
+    {
+      "description": "Facial expression",
+      "mid": "/m/01k74n",
+      "score": 0.9449495,
+      "topicality": 0.014656836
     },
     {
       "description": "Eyelash",
       "mid": "/m/03f52z",
-      "score": 0.90221065,
-      "topicality": 0.0009436884
+      "score": 0.9379243,
+      "topicality": 0.0019604191
     },
     {
-      "description": "Portrait photography",
-      "mid": "/m/0chml9",
-      "score": 0.8372589,
-      "topicality": 0.00703871
+      "description": "Tooth",
+      "mid": "/m/0cnxs6x",
+      "score": 0.9318806,
+      "topicality": 0.0011023364
     },
     {
       "description": "Beanie",
       "mid": "/m/02gw_5",
-      "score": 0.82272696,
-      "topicality": 0.05278128
-    },
-    {
-      "description": "Pleased",
-      "mid": "/j/4kr7kk",
-      "score": 0.80491096,
-      "topicality": 0.010614168
-    },
-    {
-      "description": "Lipstick",
-      "mid": "/m/06c7f7",
-      "score": 0.7891809,
-      "topicality": 0.002159462
-    },
-    {
-      "description": "Woolen",
-      "mid": "/m/01yh65",
-      "score": 0.7872998,
-      "topicality": 0.0012967681
-    },
-    {
-      "description": "Laughter",
-      "mid": "/m/01j3sz",
-      "score": 0.7575793,
-      "topicality": 0.030184053
+      "score": 0.886973,
+      "topicality": 0.14466581
     },
     {
       "description": "Wool",
       "mid": "/m/09kxp",
-      "score": 0.7104977,
-      "topicality": 0.005477835
+      "score": 0.87140906,
+      "topicality": 0.008447977
+    },
+    {
+      "description": "Woolen",
+      "mid": "/m/01yh65",
+      "score": 0.8634383,
+      "topicality": 0.0018553232
+    },
+    {
+      "description": "Lipstick",
+      "mid": "/m/06c7f7",
+      "score": 0.8621522,
+      "topicality": 0.007614512
+    },
+    {
+      "description": "Portrait photography",
+      "mid": "/m/0chml9",
+      "score": 0.80738485,
+      "topicality": 0.0035064644
+    },
+    {
+      "description": "Pleased",
+      "mid": "/j/4kr7kk",
+      "score": 0.7666389,
+      "topicality": 0.0011926191
+    },
+    {
+      "description": "Cosmetics",
+      "mid": "/m/014trl",
+      "score": 0.71020836,
+      "topicality": 0.008744894
+    },
+    {
+      "description": "Knitting",
+      "mid": "/m/047fr",
+      "score": 0.67535466,
+      "topicality": 0.01255979
+    },
+    {
+      "description": "Crochet",
+      "mid": "/m/0230w",
+      "score": 0.6248588,
+      "topicality": 0.0020500002
     },
     {
       "description": "Portrait",
       "mid": "/m/01dv4h",
-      "score": 0.6316589,
-      "topicality": 0.045725536
+      "score": 0.62362665,
+      "topicality": 0.03416247
     },
     {
-      "description": "Throat",
-      "mid": "/m/0mhy4",
-      "score": 0.6183814,
-      "topicality": 0.0007158399
+      "description": "Selfie",
+      "mid": "/m/0sgh53y",
+      "score": 0.58946747,
+      "topicality": 0.0029771484
+    },
+    {
+      "description": "Lip gloss",
+      "mid": "/m/01s6cj",
+      "score": 0.5688273,
+      "topicality": 0.00024958802
+    },
+    {
+      "description": "Body piercing",
+      "mid": "/m/01jtn",
+      "score": 0.5667133,
+      "topicality": 0.0042111822
+    },
+    {
+      "description": "Earring",
+      "mid": "/m/01r546",
+      "score": 0.5651442,
+      "topicality": 0.00039611143
     },
     {
       "description": "Makeover",
       "mid": "/m/02qp_b",
-      "score": 0.5609668,
-      "topicality": 0.0015137391
+      "score": 0.55962664,
+      "topicality": 0.003382066
     },
     {
-      "description": "Beret",
-      "mid": "/m/02h201",
-      "score": 0.5078257,
-      "topicality": 0.053300485
+      "description": "Eye liner",
+      "mid": "/m/0fg019",
+      "score": 0.5515644,
+      "topicality": 0.0011843516
+    }
+  ],
+  "localizedObjectAnnotations": [
+    {
+      "boundingPoly": {
+        "normalizedVertices": [
+          {
+            "x": 0.15527344,
+            "y": 0.07080078
+          },
+          {
+            "x": 1,
+            "y": 0.07080078
+          },
+          {
+            "x": 1,
+            "y": 0.5546875
+          },
+          {
+            "x": 0.15527344,
+            "y": 0.5546875
+          }
+        ]
+      },
+      "mid": "/m/02dl1y",
+      "name": "Hat",
+      "score": 0.7177563
     },
     {
-      "description": "Cosmetic dentistry",
-      "mid": "/m/03rz8v",
-      "score": 0.50302905,
-      "topicality": 0.001061169
+      "boundingPoly": {
+        "normalizedVertices": [
+          {
+            "x": 0.012145996,
+            "y": 0.072753906
+          },
+          {
+            "x": 1,
+            "y": 0.072753906
+          },
+          {
+            "x": 1,
+            "y": 0.98828125
+          },
+          {
+            "x": 0.012145996,
+            "y": 0.98828125
+          }
+        ]
+      },
+      "mid": "/m/01g317",
+      "name": "Person",
+      "score": 0.6550725
     }
   ],
   "safeSearchAnnotation": {
     "adult": "VERY_UNLIKELY",
     "medical": "VERY_UNLIKELY",
-    "racy": "UNLIKELY",
+    "racy": "VERY_UNLIKELY",
     "spoof": "VERY_UNLIKELY",
     "violence": "VERY_UNLIKELY"
   }
